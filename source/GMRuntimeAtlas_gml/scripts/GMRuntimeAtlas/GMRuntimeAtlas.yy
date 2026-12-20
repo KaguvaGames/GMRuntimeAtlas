@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMRuntimeAtlas",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMRuntimeAtlas",
+  "parent":{
+    "name":"GMRuntimeAtlas",
+    "path":"folders/GMRuntimeAtlas.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

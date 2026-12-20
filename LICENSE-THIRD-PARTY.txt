@@ -1,0 +1,5 @@
+GMRuntimeAtlas contains no code of others.
+
+The order of the fields that GMRuntimeAtlasWeb.js relies on was read in the source of GameMaker's HTML5 runner
+(https://github.com/YoYoGames/GameMaker-HTML5, Apache License 2.0). None of that code is copied here.
+Collage by TabularElf (MIT) was read to compare what it can do. None of its code is used.

@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_atlas_copy",
+  "name":"shd_atlas_copy",
+  "parent":{
+    "name":"GMRuntimeAtlas",
+    "path":"folders/GMRuntimeAtlas.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}
