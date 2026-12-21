@@ -113,6 +113,11 @@ With filtering, scaling and turning, the largest difference to the separate spri
 
 Nothing to build. `python tools/make_demo_yy.py` writes the project files again after a script was added.
 
+## Support
+
+GMRuntimeAtlas is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
+
 ## Licence
 
 GMRuntimeAtlas: free to use, also in games you sell. Your game's credits must say "Uses GMRuntimeAtlas by Kaguva Games". See [LICENSE](LICENSE).
