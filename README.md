@@ -79,7 +79,7 @@ The demo tests itself with `GMRUNTIMEATLAS_AUTOTEST=1` (in a browser `?atlas_aut
 `gmruntimeatlas_autotest_log.txt` in the save folder. It draws every picture twice, from the atlas and from a separate sprite, and compares all pixels: also
 while pages are being made, with surfaces thrown away at every third step, and through 700 steps of random adding and deleting.
 
-### Results, 2026-12-20
+### Results, 2026-12-20 (real phones 2026-12-22)
 
 | Platform | Result | 1000 pictures packed, 2 ms per step | Longest step |
 |---|---|---|---|
@@ -89,6 +89,8 @@ while pages are being made, with surfaces thrown away at every third step, and t
 | iOS simulator | pass, 7968 checks | 16.3 s | 178 ms |
 | HTML5, Edge on a laptop | pass, 7473 checks | 4.9 s | 110 ms |
 | Android emulator, Android 15 on a Mac mini M1 | pass, 8311 checks | 2.7 s | 7 ms |
+| iPhone 13 (real phone) | pass, 7672 checks | 11.7 s | 66 ms |
+| Pixel 9, Android 17 (real phone) | pass, 8590 checks | 3.3 s | 9 ms |
 
 Linux and the simulator ran on computers that were busy with other builds, so their times are upper limits. The game was never stopped for longer than
 the step in the last column, but those steps are visible as a hitch: load large amounts behind a loading screen.
@@ -107,7 +109,7 @@ With filtering, scaling and turning, the largest difference to the separate spri
 | `tools/build_web.ps1`, then `node tools/web_run.mjs <site> <out> --query atlas_autotest=1 --until RESULT=` | HTML5, in headless Edge |
 | `tests/measure/run_windows.ps1` (`-Library` for the library's own sprites), `tests/measure/run_library_web.sh` | The measurements |
 
-**Not tried yet:** a real phone, the compiled (YYC) output, consoles, Opera GX, Firefox and Safari, web addresses of a real server, and `atlas_load` on HTML5.
+**Not tried yet:** other real phones (older or slower ones), the compiled (YYC) output, consoles, Opera GX, Firefox and Safari, web addresses of a real server, and `atlas_load` on HTML5.
 
 ## Building
 
