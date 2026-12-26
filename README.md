@@ -12,6 +12,20 @@ avatar = atlas_sprite_add(atlas, "avatar.png", 1, false, false, 32, 32);
 draw_sprite(avatar, 0, x, y);
 ```
 
+## When to use it
+
+**A good choice for:**
+
+- Games that load hundreds of pictures while running, such as mods, avatars, skins and player levels.
+- Web games on slow phones: 500 loaded pictures went from 35 to 17 ms a frame in a slowed browser.
+- Keeping your drawing code: you get a normal sprite and use draw_sprite as always.
+
+**Better with something else:**
+
+- A few dozen loaded pictures: sprite_add is enough, and the gain would be small.
+- Pictures you already have when you build the game: put them in the project, and GameMaker packs them by itself.
+- A picture that changes every frame: draw it on a surface, because each change here makes a whole texture page again.
+
 ## Do you need it?
 
 `sprite_add` gives every picture its own texture, and every change of texture ends a draw batch. Drawing them takes this many milliseconds per frame:
