@@ -131,9 +131,9 @@ Nothing to build. `python tools/make_demo_yy.py` writes the project files again 
 
 ## Support
 
-GMRuntimeAtlas is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+GMRuntimeAtlas is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva
 on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
 
 ## Licence
 
-GMRuntimeAtlas: free to use, also in games you sell. Your game's credits must say "Uses GMRuntimeAtlas by Kaguva Games". See [LICENSE](LICENSE).
+GMRuntimeAtlas: free to use, also in games you sell. Your game's credits must say "Uses GMRuntimeAtlas by Kaguva". See [LICENSE](LICENSE).

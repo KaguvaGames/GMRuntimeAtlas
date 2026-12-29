@@ -18,7 +18,7 @@ source = open(f'{root}/extensions/{name}/{name}.js', encoding='utf-8').read()
 for f, n in functions.items():
     assert len(re.search(r'function ' + f + r'\(([^)]*)\)', source).group(1).split(',')) == n, f
 entry = {'$GMExtension': '', '%Name': name, 'androidactivityinject': None, 'androidclassname': '', 'androidcodeinjection': '', 'androidinject': None, 'androidmanifestinject': None, 'androidPermissions': [], 'androidProps': False, 'androidsourcedir': '',
-    'author': 'Kaguva Games', 'classname': '', 'copyToTargets': web, 'description': '', 'exportToGame': True, 'extensionVersion': '1.0.0',
+    'author': 'Kaguva', 'classname': '', 'copyToTargets': web, 'description': '', 'exportToGame': True, 'extensionVersion': '1.0.0',
     'files': [{'$GMExtensionFile': 'v1', '%Name': '', 'constants': [], 'copyToTargets': web, 'filename': name + '.js', 'final': '',
         'functions': [{'$GMExtensionFunction': '', '%Name': f, 'argCount': 0, 'args': [2] * n, 'documentation': '', 'externalName': f, 'help': '', 'hidden': True, 'kind': 5, 'name': f, 'resourceType': 'GMExtensionFunction', 'resourceVersion': '2.0', 'returnType': 2} for f, n in functions.items()],
         'init': '', 'kind': 5, 'name': '', 'origname': '', 'ProxyFiles': [], 'resourceType': 'GMExtensionFile', 'resourceVersion': '2.0', 'uncompress': False, 'usesRunnerInterface': False}],
